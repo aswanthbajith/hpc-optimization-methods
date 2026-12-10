@@ -1,0 +1,22 @@
+# Build output
+build/
+cmake-build-*/
+
+# Compiled objects and binaries
+*.o
+*.obj
+*.a
+*.so
+gold_phase_change
+game_of_life
+image_filters
+
+# Run outputs left in a project root by accident (the canonical ones
+# live under results/)
+/trajectory.csv
+/run.log
+/snapshot_*.xyz
+
+# Editor / OS
+.vscode/
+.DS_Store
