@@ -1,11 +1,4 @@
-# HPC Optimization Methods — Rebuilt Portfolio Projects
-
-Three high-performance computing projects, rebuilt as clean, portfolio-ready
-code in a layout of my own. They come from the HPC Optimization Methods
-course (WS 2025/26) at Deggendorf Institute of Technology, where they
-earned a grade of 1.7 — but this repository is **not** the course
-submission. There are no weekly learning logs here and nothing is copied
-from the course template.
+# HPC Optimization Methods —  Projects
 
 | Project | What it is | Tech |
 |---|---|---|
